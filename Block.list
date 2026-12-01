@@ -1,91 +1,163 @@
 # ==========================================
-# Block.list V2.0
+
+# Block.list V2.2
+
 # 自定义广告 / 遥测 / 可疑域名补充拦截
+
 # 配合 AdRules 使用
+
 # ==========================================
 
+
 # 红果短剧
+
 DOMAIN-KEYWORD,ad.qznovelvod
-DOMAIN-KEYWORD,applog
+
+DOMAIN,applog.zijieapi.com
+
 DOMAIN-KEYWORD,dig.bdurl
+
 DOMAIN-KEYWORD,dig.zjurl
+
 DOMAIN-SUFFIX,ndcpp.com
 
+
 # ── 小说广告组合规则 ───────────────────────────
+
 AND,((DOMAIN-KEYWORD,fqnovel),(DOMAIN-KEYWORD,misc))
+
 AND,((DOMAIN-KEYWORD,zijieapi),(DOMAIN-KEYWORD,ads))
+
 
 # ===== 1. 日志确认的可疑域名 =====
 
+
 DOMAIN,www.c0o1itlio0.com
+
 DOMAIN,www.w7l0a.top
+
 
 
 # ===== 2. 创维 / 酷开遥测 =====
 
-DOMAIN-SUFFIX,bytelog.skysrt.com
+
+DOMAIN,bytelog.skysrt.com
+
 
 
 # ===== 3. 新浪旧接口 =====
 
+
 DOMAIN,int.dpool.sina.com.cn
+
 
 
 # ===== 4. 小米广告 / 遥测 =====
 
+
 DOMAIN-SUFFIX,ad.xiaomi.com
-DOMAIN,sdkconfig.ad.xiaomi.com
+
 DOMAIN,data.mistat.xiaomi.com
+
 DOMAIN,data.mistat.intl.xiaomi.com
+
 DOMAIN-SUFFIX,tracking.miui.com
+
 DOMAIN-SUFFIX,log.miui.com
+
 DOMAIN-SUFFIX,miui-analytics.xiaomi.com
+
 DOMAIN-SUFFIX,ad.miui.com
-DOMAIN-SUFFIX,api.ad.xiaomi.com
+
 DOMAIN-SUFFIX,stat.xiaomi.com
+
 DOMAIN-SUFFIX,analytics.miui.com
+
 
 
 # ===== 5. 华为广告 / 遥测 =====
 
+
 DOMAIN-SUFFIX,ads.huawei.com
+
 DOMAIN,logservice.hicloud.com
+
 DOMAIN,metrics.data.hicloud.com
-DOMAIN-SUFFIX,metrics1.data.hicloud.com
-DOMAIN-SUFFIX,metrics2.data.hicloud.com
+
+DOMAIN,metrics1.data.hicloud.com
+
+DOMAIN,metrics2.data.hicloud.com
+
 
 
 # ===== 6. OPPO / OnePlus / realme =====
 
+
 DOMAIN-SUFFIX,ads.heytap.com
+
 DOMAIN-SUFFIX,analytics.coloros.com
+
 DOMAIN-SUFFIX,track.heytap.com
+
 DOMAIN-SUFFIX,adsfs.heytap.com
+
 DOMAIN-SUFFIX,logservice.heytap.com
+
 
 
 # ===== 7. vivo =====
 
+
 DOMAIN-SUFFIX,tracking.vivo.com.cn
+
 DOMAIN,sdkconfig.ad.vivo.com.cn
+
 DOMAIN-SUFFIX,ads.vivo.com.cn
+
 
 
 # ===== 8. 百度广告 / 统计 =====
 
+
 DOMAIN-SUFFIX,cpro.baidu.com
+
 DOMAIN-SUFFIX,pos.baidu.com
+
 DOMAIN,j.baidu.com
+
 DOMAIN,hm.baidu.com
+
 DOMAIN,hmma.baidu.com
+
 DOMAIN,pv.baidu.com
+
 DOMAIN,nsclick.baidu.com
+
 DOMAIN,click.baidu.com
+
 DOMAIN,sclick.baidu.com
+
 DOMAIN,union.baidu.com
+
 
 
 # ===== 9. 网易广告 / 统计 =====
 
+
 DOMAIN,oadv.163.com
+
 DOMAIN,analytics.163.com
+
+
+
+# ===== 10. 德施曼智能 · 开屏广告 =====
+
+# 依据其隐私政策披露的广告 SDK：穿山甲 / 优量汇 / Sigmob
+
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+
+DOMAIN-SUFFIX,pglstatp-toutiao.com
+
+DOMAIN-SUFFIX,gdt.qq.com
+
+DOMAIN-SUFFIX,sigmob.cn

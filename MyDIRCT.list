@@ -1,113 +1,213 @@
-# MyDIRCT.list V2.3 — 精简精准直连规则
+# MyDIRCT.list V2.4 — 精简精准直连规则
+
 # 配套：WeChat / Baidu / NetEase / Unbreak / ASN.China
+
 # 原则：仅保留确有直连价值的规则；避免覆盖 TikTok / Emby / 海外服务
-# 更新：2026-11-15
+
+# 更新：2026-12-01
+
 
 # 0. 已验证必须直连
+
 DOMAIN-SUFFIX,appstorrent.ru
+
 DOMAIN-SUFFIX,beup.tannel.asia
+
 DOMAIN-SUFFIX,aihao.hk
+
 DOMAIN-SUFFIX,hk.hishis.cn
 
+
 # 直连网盘
+
 DOMAIN-SUFFIX,wormhole.app
+
 DOMAIN-SUFFIX,filebin.net
+
 DOMAIN-SUFFIX,sharrr.com
+
 DOMAIN-SUFFIX,buzzheavier.com
 
+
 # mcafee杀毒
+
 DOMAIN-SUFFIX,mcafee.com
+
 DOMAIN-SUFFIX,mcafee.cn
+
 DOMAIN-SUFFIX,mcafee-cloud.com
+
 DOMAIN-SUFFIX,nai.com
+
 DOMAIN-SUFFIX,siteadvisor.com
+
 DOMAIN-SUFFIX,trustedsource.org
-DOMAIN-KEYWORD,mcafee
+
 
 # 1. 证券 / 行情 / 金融数据
+
 DOMAIN-SUFFIX,sse.com.cn
+
 DOMAIN-SUFFIX,szse.cn
+
 DOMAIN-SUFFIX,shfe.com.cn
+
 DOMAIN-SUFFIX,dce.com.cn
+
 DOMAIN-SUFFIX,czce.com.cn
+
 DOMAIN-SUFFIX,cffex.com.cn
+
 DOMAIN-SUFFIX,sge.com.cn
+
 DOMAIN-SUFFIX,neeq.com.cn
+
 DOMAIN-SUFFIX,chinamoney.com.cn
+
 DOMAIN-SUFFIX,cfmmc.com.cn
+
 DOMAIN-SUFFIX,csrc.gov.cn
 
+
 # 券商 / 交易
+
 DOMAIN-SUFFIX,htsc.com.cn
+
 DOMAIN-SUFFIX,hithink.com
+
 DOMAIN-SUFFIX,hscloud.cn
+
 DOMAIN-SUFFIX,gjzq.com.cn
+
 DOMAIN-SUFFIX,gtja.com
+
 DOMAIN-SUFFIX,citic.com
+
 DOMAIN-SUFFIX,citics.com
+
 DOMAIN-SUFFIX,cs.ecitic.com
+
 DOMAIN-SUFFIX,csci.com.cn
+
 DOMAIN-SUFFIX,cmschina.com
+
 DOMAIN-SUFFIX,cmbchina.com
+
 DOMAIN-SUFFIX,pingan.com.cn
+
 DOMAIN-SUFFIX,pa18.com
+
 DOMAIN-SUFFIX,swsc.com.cn
+
 DOMAIN-SUFFIX,swhysc.com
+
 DOMAIN-SUFFIX,gf.com.cn
+
 DOMAIN-SUFFIX,gfzq.com.cn
+
 DOMAIN-SUFFIX,haitong.com
+
 DOMAIN-SUFFIX,htsec.com
+
 DOMAIN-SUFFIX,xyzq.com.cn
+
 DOMAIN-SUFFIX,xzsec.com
+
 DOMAIN-SUFFIX,cicc.com.cn
+
 DOMAIN-SUFFIX,ciccfinance.com
+
 DOMAIN-SUFFIX,foundersc.com
+
 DOMAIN-SUFFIX,chinastock.com.cn
+
 DOMAIN-SUFFIX,guosen.com.cn
+
 DOMAIN-SUFFIX,essence.com.cn
+
 DOMAIN-SUFFIX,ebscn.com
+
 DOMAIN-SUFFIX,hazq.com
+
 DOMAIN-SUFFIX,zts.com.cn
 
+
 # 行情 / 投资 / 量化
+
 DOMAIN-SUFFIX,eastmoney.com
+
 DOMAIN-SUFFIX,em.com.cn
+
 DOMAIN-SUFFIX,dfcfw.com
+
 DOMAIN-SUFFIX,choicedata.com.cn
+
 DOMAIN-SUFFIX,10jqka.com.cn
+
 DOMAIN-SUFFIX,ths.com.cn
+
 DOMAIN-SUFFIX,stockstar.com
+
 DOMAIN-SUFFIX,wind.com.cn
+
 DOMAIN-SUFFIX,windquant.com
+
 DOMAIN-SUFFIX,xueqiu.com
+
 DOMAIN-SUFFIX,xqimg.com
+
 DOMAIN-SUFFIX,jisilu.cn
+
 DOMAIN-SUFFIX,lixinger.com
+
 DOMAIN-SUFFIX,joinquant.com
+
 DOMAIN-SUFFIX,uqer.io
+
 DOMAIN-SUFFIX,gw.com.cn
+
 DOMAIN-SUFFIX,dzh.com
+
 DOMAIN-SUFFIX,tdx.com.cn
 
+
 # 2. 迅雷 / 下载
+
 DOMAIN-SUFFIX,xunlei.com
+
 DOMAIN-SUFFIX,sandai.net
+
 DOMAIN-SUFFIX,thundercdn.com
+
 DOMAIN-SUFFIX,00cdn.com
+
 DOMAIN-SUFFIX,88cdn.com
+
 DOMAIN-SUFFIX,kanimg.com
+
 DOMAIN-SUFFIX,kankan.com
+
 DOMAIN-SUFFIX,p2cdn.com
 
+
 # 3. 百度网盘补充
+
 DOMAIN-SUFFIX,baidupcs.com
+
 DOMAIN-SUFFIX,baidupan.com
-DOMAIN-SUFFIX,pan.baidu.com
+
+DOMAIN,pan.baidu.com
+
 
 # 4. 创维 IPTV
+
 DOMAIN-SUFFIX,gitv.tv
-DOMAIN-SUFFIX,skysrt.com
+
+# skysrt.com 已删除：其余子域名由 China 集直连，bytelog 遥测在 Block 中拦截
+
 
 # 5. 日志确认服务
+
 DOMAIN-SUFFIX,yunxish.com
+
 DOMAIN-SUFFIX,kafan.cn

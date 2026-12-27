@@ -1,13 +1,13 @@
 # ==========================================
-
-# Block.list V2.2
+# Block.list V2.4
 # 自定义广告 / 遥测 / 可疑域名补充拦截
-# 配合 AdRules 使用
-
+# 配合 AdRules 使用，圈X 与 Nikki(Mihomo) 通用
+# 2026-12-27: 红果补充穿山甲/Pangle 广告域；
+#             AND 组合改 DOMAIN-WILDCARD 等价写法
 # ==========================================
 
 
-# 红果短剧
+# ===== 红果短剧 / 番茄小说 =====
 
 DOMAIN-KEYWORD,ad.qznovelvod
 DOMAIN,applog.zijieapi.com
@@ -15,14 +15,28 @@ DOMAIN-KEYWORD,dig.bdurl
 DOMAIN-KEYWORD,dig.zjurl
 DOMAIN-SUFFIX,ndcpp.com
 
-# ── 小说广告组合规则 ───────────────────────────
-
-# AND,((DOMAIN-KEYWORD,fqnovel),(DOMAIN-KEYWORD,misc))
-# AND,((DOMAIN-KEYWORD,zijieapi),(DOMAIN-KEYWORD,ads))
+# 小说广告组合规则（AND 的通配符等价写法，两关键词任意顺序）
 DOMAIN-WILDCARD,*misc*fqnovel*
 DOMAIN-WILDCARD,*fqnovel*misc*
 DOMAIN-WILDCARD,*ads*zijieapi*
 DOMAIN-WILDCARD,*zijieapi*ads*
+
+# 穿山甲 / Pangle 广告域与素材域
+# 只拦广告专用域，不封 zijieapi / snssdk 主域；金币激励广告会受影响
+DOMAIN-KEYWORD,pangolin
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com
+DOMAIN-SUFFIX,pglstatp-toutiao1.com
+DOMAIN-SUFFIX,pangle.io
+DOMAIN-KEYWORD,-ad-sign.byteimg.com
+DOMAIN,ad.toutiao.com
+DOMAIN,zlink.ugsdk.cn
+DOMAIN-KEYWORD,reading-ad
+DOMAIN-KEYWORD,qznovelvod-ad
+DOMAIN-WILDCARD,*ads?-normal*
+DOMAIN,ug-sinfonlinea.bytedance.com
+DOMAIN,lf-normal-gr-sourcecdn.bytegecko.com
+DOMAIN,lf-webcast-gr-sourcecdn.bytegecko.com
+DOMAIN,activity-ag.awemeughun.com
 
 
 # ===== 1. 日志确认的可疑域名 =====
@@ -30,13 +44,16 @@ DOMAIN-WILDCARD,*zijieapi*ads*
 DOMAIN,www.c0o1itlio0.com
 DOMAIN,www.w7l0a.top
 
+
 # ===== 2. 创维 / 酷开遥测 =====
 
 DOMAIN,bytelog.skysrt.com
 
+
 # ===== 3. 新浪旧接口 =====
 
 DOMAIN,int.dpool.sina.com.cn
+
 
 # ===== 4. 小米广告 / 遥测 =====
 
@@ -50,6 +67,7 @@ DOMAIN-SUFFIX,ad.miui.com
 DOMAIN-SUFFIX,stat.xiaomi.com
 DOMAIN-SUFFIX,analytics.miui.com
 
+
 # ===== 5. 华为广告 / 遥测 =====
 
 DOMAIN-SUFFIX,ads.huawei.com
@@ -57,6 +75,7 @@ DOMAIN,logservice.hicloud.com
 DOMAIN,metrics.data.hicloud.com
 DOMAIN,metrics1.data.hicloud.com
 DOMAIN,metrics2.data.hicloud.com
+
 
 # ===== 6. OPPO / OnePlus / realme =====
 
@@ -66,11 +85,13 @@ DOMAIN-SUFFIX,track.heytap.com
 DOMAIN-SUFFIX,adsfs.heytap.com
 DOMAIN-SUFFIX,logservice.heytap.com
 
+
 # ===== 7. vivo =====
 
 DOMAIN-SUFFIX,tracking.vivo.com.cn
 DOMAIN,sdkconfig.ad.vivo.com.cn
 DOMAIN-SUFFIX,ads.vivo.com.cn
+
 
 # ===== 8. 百度广告 / 统计 =====
 
@@ -85,10 +106,12 @@ DOMAIN,click.baidu.com
 DOMAIN,sclick.baidu.com
 DOMAIN,union.baidu.com
 
+
 # ===== 9. 网易广告 / 统计 =====
 
 DOMAIN,oadv.163.com
 DOMAIN,analytics.163.com
+
 
 # ===== 10. 德施曼智能 · 开屏广告 =====
 # 依据其隐私政策披露的广告 SDK：穿山甲 / 优量汇 / Sigmob

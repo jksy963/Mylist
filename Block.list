@@ -1,9 +1,10 @@
 # ==========================================
-# Block.list V2.4
+# Block.list V2.5
 # 自定义广告 / 遥测 / 可疑域名补充拦截
 # 配合 AdRules 使用，圈X 与 Nikki(Mihomo) 通用
 # 2026-12-27: 红果补充穿山甲/Pangle 广告域；
 #             AND 组合改 DOMAIN-WILDCARD 等价写法
+# 2026-12-29: 红果广告素材图域 ecombdimg.com（日志两次实锤）
 # ==========================================
 
 
@@ -37,6 +38,8 @@ DOMAIN,ug-sinfonlinea.bytedance.com
 DOMAIN,lf-normal-gr-sourcecdn.bytegecko.com
 DOMAIN,lf-webcast-gr-sourcecdn.bytegecko.com
 DOMAIN,activity-ag.awemeughun.com
+# 广告素材图域（抖音电商图片域，带货商品图会一并受影响）
+DOMAIN-SUFFIX,ecombdimg.com
 
 
 # ===== 1. 日志确认的可疑域名 =====
